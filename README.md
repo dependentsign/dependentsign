@@ -24,4 +24,8 @@ I am open to **part-time AI research internships during the academic year** and 
 - [Awesome-LLM-based-Evaluators](https://github.com/dependentsign/Awesome-LLM-based-Evaluators): curated research on LLM-as-a-Judge and behavioral evaluation.
 - [EX-FEVER](https://github.com/dependentsign/EX-FEVER): benchmark, dataset, and code for multi-hop explainable fact verification.
 
+## Side project
+
+- [ClaudeUsageWidget](https://github.com/dependentsign/ClaudeUsageWidget): a macOS desktop widget for monitoring Claude AI usage limits and reset times.
+
 [Homepage](https://www.huanhuanma.top/) · [Google Scholar](https://scholar.google.com/citations?user=B4ZlbH8AAAAJ) · [LinkedIn](https://www.linkedin.com/in/huanhuan-ma-727ab625b/)
