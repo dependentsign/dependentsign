@@ -12,6 +12,7 @@ I am open to **part-time AI research internships during the academic year** and 
 
 ## Selected work
 
+- [Sycophancy Suppression Can Impair Rational Updating: Anti-Sycophancy Should Preserve the Ability to Update](https://openreview.net/forum?id=52ooNZAzfk) — EMNLP 2026 Findings
 - [Beyond BFI: The CSI for Enhanced Reliability and Validity in Evaluating LLM Personality Traits](https://openreview.net/forum?id=9J1wikUlHY) — preprint, 2026 · [code](https://github.com/dependentsign/CSI)
 - [Scaling LLM Agent Learning with Data Synthesis: A Comprehensive Survey](https://openreview.net/forum?id=pQYwkpYmLy) — preprint, 2026
 - [EX-FEVER: A Dataset for Multi-hop Explainable Fact Verification](https://aclanthology.org/2024.findings-acl.556/) — ACL 2024 Findings · [code and data](https://github.com/dependentsign/EX-FEVER)
